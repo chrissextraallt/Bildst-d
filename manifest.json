@@ -1,0 +1,17 @@
+{
+  "name": "Theodors Bildstöd",
+  "short_name": "Bildstöd",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f3fbf8",
+  "theme_color": "#54c7b1",
+  "description": "Svensk bildstödsapp med talsyntes.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
